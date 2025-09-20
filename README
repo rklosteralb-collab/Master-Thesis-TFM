@@ -1,0 +1,27 @@
+# Skin Effect in 2D Non-Hermitian Lattice Systems with a Flat Band
+
+> Code and materials for the Master’s Thesis by **Rodrigo Kloster Albarracín** (MSc. Quantum Science & Technology, UPV-EHU). Focus: **PT symmetry**, **non-reciprocity**, **Non-Hermitian Skin Effect (NHSE)** in 1D and 2D, with a 2D **Lieb lattice** hosting a flat band.
+
+---
+
+## Overview (TL;DR)
+
+This thesis relaxes Hermiticity to study **PT-symmetric** and **non-reciprocal** tight-binding models. It analyzes 1D chains (Hatano–Nelson; SSH in Hermitian, PT-symmetric, and non-reciprocal variants) and extends to 2D lattices (asymmetric square and **Lieb lattice**). A key message: **point-gap winding** diagnoses NHSE in 1D, while in 2D a **finite spectral area under PBC** predicts NHSE under OBC. In the 2D non-Hermitian Lieb lattice, a **chiral flat band** persists at \(E=0\) and dispersive bands form finite areas in the complex plane, correlating with **corner-localized skin modes**. 
+---
+
+## Main Contributions
+
+- **Foundations of non-Hermitian physics**: biorthogonality, **PT symmetry**, and **exceptional points (EPs)** separating real/complex spectral phases.   
+- **Hatano–Nelson (1D)**: asymmetric hoppings \((t_R \neq t_L)\) yield an elliptical complex spectrum (PBC) and **NHSE** (OBC). 
+- **SSH chain (1D)**:
+  - **Hermitian**: bulk **winding number** ↔ protected **edge states** at \(E=0\). 
+  - **PT-symmetric**: EP-driven transition between unbroken/partially-broken/broken regimes; real → complex spectra. 
+  - **Non-reciprocal**: **point-gap winding** in the complex plane predicts NHSE; standard bulk-boundary correspondence fails.
+- **2D extension**:
+  - **Square lattice**: NHSE persists in 2D; **spectral-area** criterion replaces 1D winding as bulk diagnostic.
+  - **Lieb lattice (2D)**: keeps the flat band at \(E=0\); with non-reciprocal intracell hoppings (bias \(\delta\)), PBC bands inflate into **finite-area patches** → **corner-accumulating NHSE** under OBC. 
+
+---
+
+## Repository Structure (suggested)
+
